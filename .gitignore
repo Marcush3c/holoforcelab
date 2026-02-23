@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+.venv/
+venv/
+
+# Simulation state
+lab_state.json
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
